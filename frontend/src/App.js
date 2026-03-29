@@ -2,6 +2,8 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './store/authStore';
 import { ProtectedRoute } from './components/common/ProtectedRoute';
+import { LanguageProvider } from './contexts/LanguageContext';
+import WhatsAppButton from './components/common/WhatsAppButton';
 
 // Public Pages
 import Home from './pages/public/Home';
@@ -52,9 +54,11 @@ const RECEP_ROLES = ['receptionist', 'admin', 'manager'];
 
 function App() {
   return (
-    <AuthProvider>
-      <Router>
-        <Routes>
+    <LanguageProvider>
+      <AuthProvider>
+        <Router>
+          <WhatsAppButton />
+          <Routes>
           {/* Public Routes */}
           <Route path="/" element={<Home />} />
           <Route path="/rooms" element={<Rooms />} />
@@ -106,8 +110,9 @@ function App() {
           {/* Catch all */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </Router>
-    </AuthProvider>
+        </Router>
+      </AuthProvider>
+    </LanguageProvider>
   );
 }
 
