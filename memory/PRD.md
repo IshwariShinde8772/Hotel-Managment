@@ -68,14 +68,17 @@ Built with React (frontend) + FastAPI (Python backend) + MongoDB.
 - [x] Feedback moderation
 - [x] Enquiry management
 
-### Feb 2026 — Panchavati Hotel Branding
+### Feb 2026 — Panchavati Hotel Branding + Language + WhatsApp
 - [x] Fixed Navbar.js duplicate export crash
 - [x] Full Home page redesign — Nashik ghat hero, "Panchavati Hotel" branding, About section, Stats bar, Special offer banner
-- [x] Updated ALL "Grand Stay Hotel" → "Panchavati Hotel, Nashik" across frontend (7 files)
+- [x] Updated ALL "Grand Stay Hotel" → "Panchavati Hotel, Nashik" across frontend (7 files) + backend
 - [x] Updated all backend defaults and MongoDB hotel_settings to Panchavati Hotel
 - [x] Updated PDF bill text in Bookings.js, BillGenerator.js, MyBookings.js
 - [x] Responsive design (mobile/tablet/desktop)
-- [x] Navbar responsive with whitespace-nowrap fix for tablet
+- [x] Multilingual support: EN / HI (Hindi) / MR (Marathi) — full page translation via LanguageContext
+- [x] Language persists across navigation via localStorage
+- [x] WhatsApp floating button (bottom-right) with pulse animation and hover tooltip
+- [x] Mobile hamburger menu includes language switcher buttons
 
 ## P0 — Critical (Done)
 - [x] Auth system
