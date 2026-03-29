@@ -1,0 +1,105 @@
+{
+  "theme_and_archetype": {
+    "domain": "Hotel Management System",
+    "theme": "Light",
+    "archetype": "Archetype 1: Organic & Earthy",
+    "reasoning": "The application balances public-facing hospitality marketing with dense, high-utility administration. The provided palette of greens and oranges naturally maps to the earthy, trusting, and grounded characteristics of Archetype 1. We strictly enforce a light theme to maintain a clean, professional, and accessible environment across all user roles."
+  },
+  "colors": {
+    "primary": "#2D6A4F",
+    "accent": "#E76F00",
+    "backgrounds": {
+      "light_green": "#D8F3DC",
+      "light_orange": "#FFF3E0",
+      "white": "#FFFFFF"
+    },
+    "text": {
+      "dark": "#1B1B1B",
+      "muted": "#6B7280",
+      "navbar_sidebar": "#FFFFFF",
+      "button": "#FFFFFF"
+    },
+    "surfaces": {
+      "navbar_sidebar_bg": "#2D6A4F",
+      "button_bg": "#E76F00",
+      "button_hover": "#C45E00",
+      "card_bg": "#FFFFFF"
+    },
+    "states": {
+      "success": "#2D6A4F",
+      "warning": "#E76F00",
+      "cta": "#E76F00"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "marketing_headings": "Cormorant Garamond, serif",
+      "dashboard_headings": "Outfit, sans-serif",
+      "body": "DM Sans, sans-serif"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight leading-snug",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed text-[#1B1B1B]",
+      "muted_small": "text-sm text-[#6B7280]",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold text-[#E76F00]"
+    }
+  },
+  "spacing_and_layout": {
+    "spacing_philosophy": "Generous Spacing (p-8, p-12) for Marketing Pages to create a premium feel. Tight, dense spacing (p-4, gap-4) for Control Room Grids in Admin/Receptionist Dashboards.",
+    "marketing_grid": "MODE A: TETRIS GRID. Asymmetric grids for the home page (e.g., hero, feature highlights) leaving breathing room.",
+    "dashboard_grid": "MODE B: CONTROL ROOM GRID. Density and scanability. Base grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 with gap-4 or gap-6. Every pixel utilized.",
+    "responsive_strategy": "Mobile: 1 column. Tablet: 2 columns. Desktop: 3+ columns with a fixed 260px left sidebar for dashboards."
+  },
+  "components_strategy": {
+    "buttons": "All primary actions must use bg-[#E76F00] text-white hover:bg-[#C45E00] transition-colors. Do not use generic blue/slate. Add optical padding.",
+    "cards": "Strictly bg-white rounded-lg shadow-sm border border-black/5 with a left-border accent: either border-l-4 border-l-[#2D6A4F] (primary info/success) or border-l-4 border-l-[#E76F00] (warning/action needed).",
+    "navigation": "All Navbars and Sidebars must use bg-[#2D6A4F] text-white. Links should have hover:bg-white/10 rounded-md. Mobile relies on a hamburger menu triggering a slide-in drawer (Shadcn Sheet component).",
+    "forms_and_inputs": "Use Shadcn components heavily customized. Input fields must have focus:ring-[#2D6A4F] or focus:ring-[#E76F00]. Do not use native HTML inputs.",
+    "tables": "Shadcn Table component. Dense row heights for admin, clear typography. Use Badge component for statuses (e.g., bg-[#2D6A4F] for Confirmed, bg-[#E76F00] for Pending).",
+    "charts": "Use Recharts (or Shadcn Charts). Lines/Bars must utilize the primary (#2D6A4F) and accent (#E76F00) colors."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "category": "hero_exterior",
+        "url": "https://images.pexels.com/photos/14442396/pexels-photo-14442396.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Luxury resort featuring a swimming pool and elegant architecture. Use as the main Home Page hero image."
+      },
+      {
+        "category": "room_interior_1",
+        "url": "https://images.pexels.com/photos/97083/pexels-photo-97083.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Elegant hotel room featuring a cozy bed. Use for Room Listings and Details."
+      },
+      {
+        "category": "room_interior_2",
+        "url": "https://images.unsplash.com/photo-1754294681773-25c7a42e503b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBob3RlbCUyMHJvb20lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzQ3NTc2NzJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Hotel room overlooking a cityscape. Use for Room Listings and Details."
+      },
+      {
+        "category": "reception_desk",
+        "url": "https://images.unsplash.com/photo-1763560705345-5aed55f99c8f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwyfHxob3RlbCUyMHJlY2VwdGlvbmlzdCUyMGRlc2t8ZW58MHx8fHwxNzc0NzU3NjczfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern hotel lobby with reception desk. Use for the About page or Dashboard login backgrounds."
+      }
+    ]
+  },
+  "pages_and_features": {
+    "Public": ["Home (Hero + Availability Search)", "Rooms Listing (Filters)", "Room Detail (Booking flow)", "About", "Contact", "Login", "Register"],
+    "Customer_Dashboard": ["My Bookings", "Profile", "Feedback"],
+    "Receptionist_Dashboard": ["Dashboard Summary", "Bookings Table", "Room Grid (Visual status)", "Walk-in Booking Form", "Bill Generator (GST & PDF)", "Maintenance Log"],
+    "Admin_Dashboard": ["Stats & Revenue Charts", "Manage Rooms", "Manage Staff", "All Bookings", "Reports", "Inventory", "Maintenance", "Feedback", "Enquiries", "Customers", "Settings"],
+    "Worker_Dashboard": ["My Tasks (Housekeeping/Kitchen/Server)", "Report Issue", "Schedule"]
+  },
+  "instructions_to_main_agent": [
+    "TECH STACK ENFORCEMENT: Use React 18 (.js/.jsx only, NO TypeScript), Tailwind CSS, React Router v6, and Shadcn UI.",
+    "ICONS: Use 'lucide-react' exclusively for all iconography.",
+    "STYLING CONSTRAINTS: Strictly adhere to the provided user color choices. Ensure sidebars/navbars are #2D6A4F with white text, and buttons are #E76F00 with white text.",
+    "CARD STYLING: You MUST implement cards as white with a subtle left-border accent (border-l-4 border-[#2D6A4F] or border-[#E76F00]).",
+    "NO DARK MODE: Do not implement dark mode toggles or dark mode specific classes (e.g., avoid dark:bg-slate-900).",
+    "BILL GENERATOR: For the Receptionist Bill Generator, use 'jspdf' and 'jspdf-autotable' to generate PDFs containing hotel logo/details, guest details, room details, and explicit GST breakdown.",
+    "TESTING HOOKS: ALL interactive elements (buttons, inputs, menu items, table rows) MUST include a 'data-testid' attribute using kebab-case role-based naming (e.g., data-testid='submit-booking-button').",
+    "LAYOUT WRAPPERS: Create separate layout wrapper components for Public, Customer, Receptionist, Admin, and Worker areas using React Router's <Outlet />. Dashboards should share a generic SidebarLayout component but pass different nav configurations."
+  ]
+}
