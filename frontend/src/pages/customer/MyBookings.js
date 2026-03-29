@@ -24,7 +24,7 @@ function downloadBillPDF(bill) {
   const doc = new jsPDF();
   doc.setFontSize(20);
   doc.setTextColor('#2D6A4F');
-  doc.text(bill.hotel_name || 'Grand Stay Hotel', 20, 25);
+  doc.text(bill.hotel_name || 'Panchavati Hotel, Nashik', 20, 25);
   doc.setFontSize(10);
   doc.setTextColor('#6B7280');
   if (bill.hotel_address) doc.text(bill.hotel_address, 20, 32);

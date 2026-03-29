@@ -20,7 +20,7 @@ export default function DashboardSidebar({ navItems, title }) {
         <div className="flex items-center gap-2">
           <Hotel className="h-6 w-6 text-[#E76F00]" />
           <div>
-            <p className="font-bold text-white text-sm">Grand Stay</p>
+            <p className="font-bold text-white text-sm">Panchavati Hotel</p>
             <p className="text-white/60 text-xs capitalize">{user?.role}</p>
           </div>
         </div>
@@ -66,7 +66,7 @@ export default function DashboardSidebar({ navItems, title }) {
       <div className="lg:hidden bg-[#2D6A4F] text-white flex items-center justify-between px-4 py-3 fixed top-0 left-0 right-0 z-40 shadow-md">
         <div className="flex items-center gap-2">
           <Hotel className="h-5 w-5 text-[#E76F00]" />
-          <span className="font-bold text-sm">Grand Stay — {title}</span>
+          <span className="font-bold text-sm">Panchavati — {title}</span>
         </div>
         <button onClick={() => setOpen(!open)} data-testid="mobile-sidebar-toggle">
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}

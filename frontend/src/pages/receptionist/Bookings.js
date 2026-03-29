@@ -52,7 +52,7 @@ export default function ReceptionistBookings() {
       const bill = res.data.data;
       const doc = new jsPDF();
       doc.setFontSize(18); doc.setTextColor('#2D6A4F');
-      doc.text(bill.hotel_name || 'Grand Stay Hotel', 20, 22);
+      doc.text(bill.hotel_name || 'Panchavati Hotel, Nashik', 20, 22);
       doc.setFontSize(10); doc.setTextColor('#6B7280');
       if (bill.hotel_address) doc.text(bill.hotel_address, 20, 30);
       doc.setFontSize(14); doc.setTextColor('#E76F00');
@@ -77,7 +77,7 @@ export default function ReceptionistBookings() {
       });
       const y = doc.lastAutoTable.finalY + 15;
       doc.setFontSize(11); doc.setTextColor('#2D6A4F');
-      doc.text('Thank you for choosing Grand Stay Hotel!', 105, y, { align: 'center' });
+      doc.text('Thank you for choosing Panchavati Hotel, Nashik!', 105, y, { align: 'center' });
       doc.save(`${bill.bill_number}.pdf`);
     } catch (e) { setMsg('Failed to generate bill'); }
   };

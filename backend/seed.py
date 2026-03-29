@@ -56,11 +56,11 @@ async def seed():
 
     # Hotel Settings
     await db.hotel_settings.insert_one({
-        "hotel_name": "Grand Stay Hotel",
+        "hotel_name": "Panchavati Hotel, Nashik",
         "gst_percent": 12.0,
-        "address": "123 Luxury Lane, Mumbai, Maharashtra 400001",
+        "address": "Near Ramkund Ghat, Panchavati, Nashik, Maharashtra 422003",
         "phone": "+91 98765 43210",
-        "email": "info@grandstayhotel.com",
+        "email": "info@panchavatihotel.com",
         "logo_url": None,
         "updated_at": datetime.now(timezone.utc).isoformat()
     })
@@ -195,7 +195,7 @@ async def seed():
         "check_in": bookings[2]["check_in"], "check_out": bookings[2]["check_out"],
         "nights": 3, "fare_per_night": 1600, "total_fare": 4800,
         "gst_percent": 12, "gst_amount": 576, "total_amount": 5376,
-        "hotel_name": "Grand Stay Hotel", "hotel_address": "123 Luxury Lane, Mumbai",
+        "hotel_name": "Panchavati Hotel, Nashik", "hotel_address": "Near Ramkund Ghat, Panchavati, Nashik",
         "hotel_phone": "+91 98765 43210", "generated_at": now.isoformat()
     }
     await db.bills.insert_one(bill_doc)

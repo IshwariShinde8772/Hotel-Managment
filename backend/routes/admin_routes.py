@@ -364,7 +364,7 @@ async def get_settings(request: Request, user=Depends(admin_or_manager)):
     settings = await db.hotel_settings.find_one({})
     if not settings:
         settings = {
-            "hotel_name": "Grand Stay Hotel",
+            "hotel_name": "Panchavati Hotel, Nashik",
             "gst_percent": 12.0,
             "address": "",
             "phone": "",

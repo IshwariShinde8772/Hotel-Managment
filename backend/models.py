@@ -26,7 +26,7 @@ class BaseDocument(BaseModel):
 
 # ---- Hotel Settings ----
 class HotelSettings(BaseModel):
-    hotel_name: str = "Grand Stay Hotel"
+    hotel_name: str = "Panchavati Hotel, Nashik"
     logo_url: Optional[str] = None
     gst_percent: float = 12.0
     address: Optional[str] = None

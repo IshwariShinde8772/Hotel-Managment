@@ -48,7 +48,7 @@ export default function Register() {
                 </div>
               </div>
               <h1 className="text-2xl font-bold text-[#1B1B1B]">Create Account</h1>
-              <p className="text-[#6B7280] text-sm mt-1">Join Grand Stay Hotel</p>
+              <p className="text-[#6B7280] text-sm mt-1">Join Panchavati Hotel, Nashik</p>
             </div>
 
             {error && (

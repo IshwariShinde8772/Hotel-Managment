@@ -21,7 +21,7 @@ def calc_nights(check_in: str, check_out: str) -> int:
 async def get_settings(db):
     settings = await db.hotel_settings.find_one({})
     if not settings:
-        return {"gst_percent": 12.0, "hotel_name": "Grand Stay Hotel"}
+        return {"gst_percent": 12.0, "hotel_name": "Panchavati Hotel, Nashik"}
     return settings
 
 
@@ -239,7 +239,7 @@ async def walk_in_booking(body: WalkInBooking, request: Request, user=Depends(re
         "gst_percent": gst_percent,
         "gst_amount": gst_amount,
         "total_amount": total_amount,
-        "hotel_name": settings.get("hotel_name", "Grand Stay Hotel"),
+        "hotel_name": settings.get("hotel_name", "Panchavati Hotel, Nashik"),
         "hotel_address": settings.get("address", ""),
         "hotel_phone": settings.get("phone", ""),
         "generated_at": datetime.now(timezone.utc).isoformat()
@@ -376,7 +376,7 @@ async def check_out(booking_id: str, request: Request, user=Depends(require_role
             "gst_percent": booking.get("gst_percent", 12),
             "gst_amount": booking.get("gst_amount", 0),
             "total_amount": booking.get("total_amount", 0),
-            "hotel_name": settings.get("hotel_name", "Grand Stay Hotel"),
+            "hotel_name": settings.get("hotel_name", "Panchavati Hotel, Nashik"),
             "hotel_address": settings.get("address", ""),
             "hotel_phone": settings.get("phone", ""),
             "generated_at": datetime.now(timezone.utc).isoformat()
@@ -427,7 +427,7 @@ async def get_bill(booking_id: str, request: Request, user=Depends(get_current_u
             "gst_percent": booking.get("gst_percent", 12),
             "gst_amount": booking.get("gst_amount", 0),
             "total_amount": booking.get("total_amount", 0),
-            "hotel_name": settings.get("hotel_name", "Grand Stay Hotel"),
+            "hotel_name": settings.get("hotel_name", "Panchavati Hotel, Nashik"),
             "hotel_address": settings.get("address", ""),
             "hotel_phone": settings.get("phone", ""),
             "generated_at": datetime.now(timezone.utc).isoformat()
