@@ -31,8 +31,8 @@ export default function Navbar() {
               P
             </div>
             <div className="hidden sm:block">
-              <p className="font-bold text-[#1B1B1B] text-base leading-tight">Panchavati Hotel</p>
-              <p className="text-xs text-[#6B7280] leading-tight">Nashik, Maharashtra</p>
+              <p className="font-bold text-[#1B1B1B] text-sm leading-tight whitespace-nowrap">Panchavati Hotel</p>
+              <p className="text-xs text-[#6B7280] leading-tight whitespace-nowrap">Nashik, Maharashtra</p>
             </div>
             <div className="sm:hidden">
               <p className="font-bold text-[#1B1B1B] text-sm leading-tight">Panchavati Hotel</p>

@@ -1,7 +1,14 @@
-# Hotel Management System — PRD
+# Panchavati Hotel Management System — PRD
 
 ## Project Overview
-A full-stack Hotel Management System built with React (frontend) + FastAPI (Python backend) + MongoDB.
+A full-stack Hotel Management System for **Panchavati Hotel, Nashik** (Maharashtra).
+Built with React (frontend) + FastAPI (Python backend) + MongoDB.
+
+## Hotel Identity
+- **Hotel Name**: Panchavati Hotel
+- **Location**: Near Ramkund Ghat, Panchavati, Nashik, Maharashtra 422003
+- **Theme**: Primary Green (#2D6A4F) + Accent Orange (#E76F00)
+- **Contact**: info@panchavatihotel.com | +91 98765 43210
 
 ## Architecture
 - **Frontend**: React 18, React Router v6, Tailwind CSS, Axios, jsPDF (PDF bills), recharts (charts)
@@ -9,7 +16,7 @@ A full-stack Hotel Management System built with React (frontend) + FastAPI (Pyth
 - **Database**: MongoDB (hotel_management db)
 - **Auth**: JWT-based role auth (admin/staff/customer)
 
-## What's Been Implemented (March 2025)
+## What's Been Implemented
 
 ### Backend APIs
 - `POST /api/auth/login` — unified login for admin/staff/customer
@@ -28,7 +35,7 @@ A full-stack Hotel Management System built with React (frontend) + FastAPI (Pyth
 - Staff APIs: maintenance reporting, feedback submission, task management, customer profile
 
 ### Frontend Pages
-**Public**: Home (hero + search + rooms + testimonials), Rooms (filters), Room Detail (booking panel), Login, Register
+**Public**: Home (hero Nashik ghat + search + rooms + about + testimonials), Rooms (filters), Room Detail (booking panel), Login, Register
 **Customer**: My Bookings (tabs + bill download + cancel), Profile, Feedback
 **Receptionist**: Dashboard, Bookings (checkin/checkout), Room Grid, Bill Generator (PDF), Walk-in, Maintenance
 **Admin**: Dashboard (charts + stats), Manage Rooms, Manage Staff, All Bookings, Reports, Inventory, Maintenance, Feedback, Enquiries, Customers, Settings
@@ -46,14 +53,14 @@ A full-stack Hotel Management System built with React (frontend) + FastAPI (Pyth
 - Role-based route protection
 - Payment mocked (Razorpay integration ready)
 
-## P0 — Critical (Done)
+## Completed Work
+
+### June 2025 — Initial MVP
 - [x] Auth system (admin/staff/customer)
 - [x] Room management
 - [x] Booking lifecycle (create → confirm → checkin → checkout)
 - [x] Bill generation + PDF download
 - [x] Admin dashboard with stats
-
-## P1 — High Priority (Done)
 - [x] Walk-in booking (receptionist)
 - [x] Room grid visual (receptionist)
 - [x] Inventory management
@@ -61,16 +68,34 @@ A full-stack Hotel Management System built with React (frontend) + FastAPI (Pyth
 - [x] Feedback moderation
 - [x] Enquiry management
 
-## P2 — Backlog (Future)
+### Feb 2026 — Panchavati Hotel Branding
+- [x] Fixed Navbar.js duplicate export crash
+- [x] Full Home page redesign — Nashik ghat hero, "Panchavati Hotel" branding, About section, Stats bar, Special offer banner
+- [x] Updated ALL "Grand Stay Hotel" → "Panchavati Hotel, Nashik" across frontend (7 files)
+- [x] Updated all backend defaults and MongoDB hotel_settings to Panchavati Hotel
+- [x] Updated PDF bill text in Bookings.js, BillGenerator.js, MyBookings.js
+- [x] Responsive design (mobile/tablet/desktop)
+- [x] Navbar responsive with whitespace-nowrap fix for tablet
+
+## P0 — Critical (Done)
+- [x] Auth system
+- [x] Room management
+- [x] Booking lifecycle
+- [x] Bill generation + PDF
+- [x] Panchavati Hotel branding everywhere
+
+## P1 — High Priority (Pending)
 - [ ] Real Razorpay payment integration
+- [ ] PDF Bill generation improvements (better layout, logo)
+
+## P2 — Backlog (Future)
 - [ ] Twilio OTP login
-- [ ] Cloudinary image upload
+- [ ] Cloudinary image upload for rooms
 - [ ] Email notifications on booking/checkout
 - [ ] Availability calendar (visual, date-disabled)
-- [ ] Shadcn date picker (replace native HTML inputs)
 - [ ] Room seasonal pricing UI
-- [ ] Task assignment UI for admin
 - [ ] CSV export for bookings
+- [ ] Task assignment UI for admin
 
 ## Known Limitations
 - Razorpay MOCKED (UI flow complete, auto-confirms payment)
