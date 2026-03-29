@@ -79,6 +79,8 @@ Built with React (frontend) + FastAPI (Python backend) + MongoDB.
 - [x] Language persists across navigation via localStorage
 - [x] WhatsApp floating button (bottom-right) with pulse animation and hover tooltip
 - [x] Mobile hamburger menu includes language switcher buttons
+- [x] Rooms listing page fully translated (EN/HI/MR) — filters, labels, buttons, status
+- [x] Room Detail + Booking panel fully translated (EN/HI/MR) — amenities, pricing, form, confirmation
 
 ## P0 — Critical (Done)
 - [x] Auth system
